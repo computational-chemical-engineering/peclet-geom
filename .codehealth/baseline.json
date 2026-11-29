@@ -1,18 +1,18 @@
 {
  "meta": {
   "tool": "cce-code-health",
-  "version": "0.3.0",
+  "version": "0.4.1.dev51+g5c15fd946",
   "backends": {
    "complexipy": "8.3.0",
    "lizard": "1.26.0"
   },
   "profile": "python@0",
   "profiles": {
-   "cpp": "cpp@1"
+   "cpp": "cpp@2"
   },
-  "config": "trial:.codehealth/config.toml",
-  "repo": "geom-ratchet",
-  "ref": "11ecaf84ad8ab5ebdea00d4d5645417576a17c8b",
+  "config": "77bdeec0be11c11e7be3789518555e41d83ad463:.codehealth/config.toml",
+  "repo": "geom-cpp2",
+  "ref": "77bdeec0be11c11e7be3789518555e41d83ad463",
   "schema": 1
  },
  "totals": {
@@ -25,7 +25,15 @@
   "functions_with_debt": 2,
   "brain_functions": 0,
   "file_smells": 0,
-  "errors": 0
+  "errors": 0,
+  "headline": {
+   "score": 9.51,
+   "debt": 6.0,
+   "fn_nloc": 464,
+   "debt_per_kloc": 12.93,
+   "k": 260.0,
+   "exclude_zones": []
+  }
  },
  "files": {
   "python/geom_bindings.cpp": {
@@ -458,7 +466,8 @@
    "nloc": 620,
    "health": 9.45,
    "file_smells": 0,
-   "errors": 0
+   "errors": 0,
+   "score": 9.51
   },
   "device": {
    "functions": 0,
@@ -471,7 +480,8 @@
    "nloc": 0,
    "health": 10.0,
    "file_smells": 0,
-   "errors": 0
+   "errors": 0,
+   "score": null
   },
   "host": {
    "functions": 0,
@@ -484,7 +494,8 @@
    "nloc": 0,
    "health": 10.0,
    "file_smells": 0,
-   "errors": 0
+   "errors": 0,
+   "score": null
   }
  }
 }
